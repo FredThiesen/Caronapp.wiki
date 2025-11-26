@@ -69,13 +69,10 @@ O Caronapp foi projetado para:
 - Criar viagens com horário, destino e vagas  
 - Ver detalhes da viagem  
 - Solicitar carona  
-- Aceitar/recusar solicitações  
-- Exibir informações básicas do usuário autenticado  
-- Abrir WhatsApp ou ligação com o motorista via `url_launcher`  
+- Aceitar/recusar solicitações
 - Autenticação com Firebase Auth  
 - Sincronização em tempo real com Firestore  
 - Estrutura MVVM (ViewModel + Repository)  
-- Temas customizados com `AppColors`
 
 ---
 
@@ -86,19 +83,6 @@ O Caronapp foi projetado para:
 **Backend:** Firebase  
 - Firebase Authentication  
 - Cloud Firestore  
-
-**Principais pacotes:**
-- `cloud_firestore`  
-- `firebase_auth`  
-- `provider`  
-- `url_launcher`
-
-**Estrutura geral do projeto:**
-- `/shared/models`  
-- `/shared/repos`  
-- `/core/theme`  
-- `/screens/trips`  
-- `/screens/requests`  
 
 ---
 
