@@ -1,4 +1,4 @@
-# Caronapp — Visão Geral do Projeto
+# Visão Geral do Projeto
 
 ## 🧭 1. O que é o Caronapp
 O **Caronapp** é um aplicativo mobile desenvolvido em **Flutter** com o objetivo de facilitar o compartilhamento de caronas entre estudantes e trabalhadores que percorrem trajetos similares diariamente.  
